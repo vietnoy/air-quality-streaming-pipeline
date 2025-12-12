@@ -213,3 +213,8 @@ tmp/
 
 # Kubernetes secrets (contains sensitive credentials)
 k8s/secret-real.yaml
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
