@@ -286,7 +286,7 @@ This project is for educational and portfolio purposes.
 ## 👤 Author
 
 **Khang Do**
-- Designed and implemented 99% of the system architecture
+- Designed and implemented the system architecture
 - Developed all data pipeline components
 - Configured and deployed Kubernetes infrastructure
 - Created Grafana dashboards and monitoring
